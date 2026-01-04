@@ -37,3 +37,6 @@ best_model.pth
 
 # Logs
 *.log
+
+# Private notes/reports
+*.pdf
